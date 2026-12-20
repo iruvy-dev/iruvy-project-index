@@ -1,7 +1,5 @@
 # 이루비 GitHub 프로젝트 목록
 
-[교통약자용 실내 내비게이션](#교통약자용-실내-내비게이션) · [Robot](#robot) · [Vision Inspection](#vision-inspection) · [Brownfield Equipment Monitoring](#brownfield-equipment-monitoring) · [공식 홈페이지](#공식-홈페이지)
-
 ## 교통약자용 실내 내비게이션
 
 | 저장소 | 역할 |
