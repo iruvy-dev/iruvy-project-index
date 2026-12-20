@@ -4,8 +4,6 @@
 
 ## 교통약자용 실내 내비게이션
 
-[관련 저장소 검색](https://github.com/search?q=user%3Airuvy-dev+topic%3Aaccessible-indoor-navigation&type=repositories)
-
 | 저장소 | 역할 |
 | --- | --- |
 | [iruvy-go](https://github.com/iruvy-dev/iruvy-go) | Iruvy Go 실내 길 안내 앱 |
