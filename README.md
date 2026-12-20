@@ -4,7 +4,7 @@
 
 ## 교통약자용 실내 내비게이션
 
-[GitHub 작업 보드](https://github.com/users/iruvy-dev/projects/2) · [관련 저장소 검색](https://github.com/search?q=user%3Airuvy-dev+topic%3Aaccessible-indoor-navigation&type=repositories)
+[관련 저장소 검색](https://github.com/search?q=user%3Airuvy-dev+topic%3Aaccessible-indoor-navigation&type=repositories)
 
 | 저장소 | 역할 |
 | --- | --- |
