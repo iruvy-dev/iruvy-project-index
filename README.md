@@ -12,15 +12,7 @@
 | --- | --- |
 | [iruvy-robot-platform](https://github.com/iruvy-dev/iruvy-robot-platform) | 지도, 로봇 이동, 태그, 임무 관리. |
 
-### Unitree 공식 저장소
-
-| 저장소 | 역할 |
-| --- | --- |
-| [unitree_sdk2](https://github.com/unitreerobotics/unitree_sdk2) | Go2와 R1 등을 지원하는 C++ SDK. |
-| [unitree_sdk2_python](https://github.com/unitreerobotics/unitree_sdk2_python) | SDK2의 Python 인터페이스와 예제. |
-| [unitree_ros2](https://github.com/unitreerobotics/unitree_ros2) | Unitree 로봇을 ROS 2에서 연동하기 위한 메시지와 예제. |
-| [unitree_mujoco](https://github.com/unitreerobotics/unitree_mujoco) | Go2 등 Unitree 로봇의 MuJoCo 시뮬레이터와 SDK 연동 예제. |
-| [unitree_rl_mjlab](https://github.com/unitreerobotics/unitree_rl_mjlab) | R1 모델을 포함하는 MuJoCo 기반 강화학습 저장소. |
+[Unitree 공식 GitHub](https://github.com/unitreerobotics)
 
 ## 교통약자용 실내 내비게이션
 
