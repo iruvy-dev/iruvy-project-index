@@ -11,6 +11,7 @@
 | 저장소 | 역할 |
 | --- | --- |
 | [iruvy-robot-platform](https://github.com/iruvy-dev/iruvy-robot-platform) | 지도, 로봇 이동, 태그, 임무 관리. |
+| [iruvy-robot-skills](https://github.com/iruvy-dev/iruvy-robot-skills) | Unitree RobotSkills 기반 로봇 작업 스킬 연구와 Qwen4 VLM 연동 실험. |
 
 [Unitree 공식 GitHub](https://github.com/unitreerobotics)
 
