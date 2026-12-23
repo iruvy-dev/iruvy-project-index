@@ -6,6 +6,16 @@
 | --- | --- |
 | [classys-vision-soldering](https://github.com/iruvy-dev/classys-vision-soldering) | 클래시스 온도센서 배선과 납땜 위치를 확인하는 비전검사 시스템. |
 
+### 클래시스 12월 프로젝트
+
+| 저장소 | 역할 |
+| --- | --- |
+| [classys-december-p01-uf4](https://github.com/iruvy-dev/classys-december-p01-uf4) | P01 UF4 배선 검사 대시보드 |
+| [classys-december-p02-aq3](https://github.com/iruvy-dev/classys-december-p02-aq3) | P02 AQ3 제품 화면·계측기 검사 대시보드 |
+| [classys-december-p03-beam-dot](https://github.com/iruvy-dev/classys-december-p03-beam-dot) | P03 Beam dot 형상 및 치수 검사 대시보드 |
+| [classys-december-p04-frx](https://github.com/iruvy-dev/classys-december-p04-frx) | P04 FRX 회전 중 레이저 중심점 검사 대시보드 |
+| [classys-december-p05-head-beam](https://github.com/iruvy-dev/classys-december-p05-head-beam) | P05 Head Beam 형상 검사 대시보드 |
+
 ## Robot
 
 | 저장소 | 역할 |
